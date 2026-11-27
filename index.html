@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التخزين السحابي والمنصات الإلكترونية - مروة أحمد سعد</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <h1>التخزين السحابي والمنصات الإلكترونية</h1>
+            <p class="subtitle">بحث لمادة تطبيقات الإنترنت والمنصات الإلكترونية</p>
+
+            <div class="student-badge">
+                <span><strong>إعداد الطالبة:</strong> مروة أحمد سعد</span> |
+                <span><strong>الرقم الجامعي:</strong> 2503242</span>
+            </div>
+
+            <div class="interactive-controls">
+                <button id="welcomeBtn" class="btn primary-btn">اضغط للترحيب 👋</button>
+                <button id="themeBtn" class="btn secondary-btn">تبديل الوضع الليلي 🌙</button>
+                <button id="toggleInfoBtn" class="btn outline-btn">إخفاء/إظهار المميزات 👁️</button>
+            </div>
+
+            <div id="welcomeMessage" class="welcome-box"></div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>1. مفهوم التخزين السحابي (Cloud Storage)</h2>
+            <p>
+                التخزين السحابي هو نموذج حوسبة يتيح تخزين البيانات والملفات على خوادم بعيدة عبر الإنترنت،
+                حيث تتم إدارتها وتشغيلها بواسطة مزودي خدمات الحوسبة السحابية، مما يسمح بالوصول إليها من أي مكان وفي أي وقت ومن أي جهاز متصل بالإنترنت.
+            </p>
+            <div class="image-wrapper">
+                <img src="cloud.jpg" alt="رسم توضيحي للتخزين السحابي" onerror="this.style.display='none'">
+            </div>
+        </section>
+
+        <section id="featuresSection" class="card">
+            <h2>2. أهم مميزات المنصات السحابية</h2>
+            <ul class="styled-list">
+                <li><strong>سهولة الوصول:</strong> إمكانية فتح الملفات وتعديلها من الهاتف أو الحاسوب في أي وقت.</li>
+                <li><strong>النسخ الاحتياطي التلقائي:</strong> حماية البيانات من الفقدان عند تلف الأجهزة الشخصية.</li>
+                <li><strong>التعاون المشترك:</strong> إمكانية مشاركة الملفات والعمل عليها مع فريق في نفس اللحظة.</li>
+                <li><strong>توفير المساحة:</strong> تقليل الاعتماد على وحدات التخزين الداخلية للأجهزة.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>3. أشهر منصات التخزين السحابي</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>المنصة</th>
+                            <th>الشركة المطورة</th>
+                            <th>المساحة المجانية</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Google Drive</td>
+                            <td>Google</td>
+                            <td>15 جيجابايت</td>
+                        </tr>
+                        <tr>
+                            <td>OneDrive</td>
+                            <td>Microsoft</td>
+                            <td>5 جيجابايت</td>
+                        </tr>
+                        <tr>
+                            <td>iCloud</td>
+                            <td>Apple</td>
+                            <td>5 جيجابايت</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 | الطالبة: مروة أحمد سعد (2503242)</p>
+    </footer>
+
+    <script>
+        const welcomeBtn = document.getElementById('welcomeBtn');
+        const welcomeMessage = document.getElementById('welcomeMessage');
+
+        welcomeBtn.addEventListener('click', function() {
+            welcomeMessage.textContent = "أهلاً بك يا دكتور/ة في صفحتي البحثية! أعدتها الطالبة: مروة أحمد سعد (الرقم الجامعي: 2503242) ✨";
+            welcomeMessage.style.display = "block";
+        });
+
+        const themeBtn = document.getElementById('themeBtn');
+        themeBtn.addEventListener('
